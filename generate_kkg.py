@@ -1,5 +1,6 @@
 #!/usr/bin/env python
 
+import utils.session
 import json
 
 import networkx as nx
